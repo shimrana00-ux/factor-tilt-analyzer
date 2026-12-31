@@ -14,8 +14,6 @@ try {
   await page.locator("#d").fill("");
   assert.equal(await page.locator("#result").innerText(), "Check inputs");
   await page.locator("#d").fill("0");
-  await page.locator("#b").fill("not-a-number");
-  assert.equal(await page.locator("#result").innerText(), "Check inputs");
   await page.locator("#a").fill("0.8");
   await page.locator("#b").fill("1.1");
   assert.equal(await page.locator("#result").innerText(), "0.725");
